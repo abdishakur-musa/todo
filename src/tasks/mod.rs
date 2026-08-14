@@ -101,6 +101,7 @@ impl Tasks {
         for index in 0..self.tasks.len() {
             if self.tasks[index].id == id {
                 self.tasks.remove(index);
+                break;
             }
         }
         println!("task deleted successfully")
